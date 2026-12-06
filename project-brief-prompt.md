@@ -1,3 +1,5 @@
+This older prompt is superseded. Use [the master prompt](docs/master-prompt.md) and [Update 1](docs/updates/update-01.md).
+
 I'm Shoaib, based in Toronto. I'm PMP and CSPO certified, I spent about 4.5 years as a software engineer, and I now work in project and operations management. I'm applying for junior product manager and project coordination roles where the job posting says you use AI (Claude) every day. Those roles expect me to write requirements and user stories, track delivery, analyze customer feedback and data, write documentation, and check AI output for accuracy.
 
 I don't have a portfolio that proves I can do this, so I'm building one on GitHub over the next two days. It's not tied to one industry. I want it to show I can do this work for any product.

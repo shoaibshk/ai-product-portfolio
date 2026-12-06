@@ -1,5 +1,11 @@
 # QuickPlate Master Prompt
 
+| Version | Date | What changed | Decision ID |
+| --- | --- | --- | --- |
+| 2.0 + Update 1 | 2026-12-05 | Linked Update 1; prior body remains in place until phase-end consolidation | D-007 to D-010 |
+
+Update 1 takes precedence over conflicting instructions below: [Read Update 1](updates/update-01.md). The [living to-do list](portfolio-to-do-list.md) is authoritative.
+
 Paste everything below the line into a new Claude chat (or a Claude Project's instructions) once. After that, just tell Claude which step you're on, for example: "I'm on Step 5."
 
 Keep this file in your repo (for example docs/master-prompt.md). When the project changes, edit this file so it always shows the current facts, add a line to the Change log at the bottom, and commit it with a clear message. Git keeps the history.
@@ -116,3 +122,5 @@ Ask me which step I'm on. If I say I'm starting fresh, begin with Step 1. Before
 - Dec 2026: Added the today vs. what the project adds split, with the operations and support agent gaps.
 - Dec 2026: QuickPlate is the master project with no coding. Capstone plan replaced by the master project case story (Step 20b). Added UI screens (Step 11b) and the 07-ui-mockups folder.
 - Dec 2026: Competitor research moved to Step 4 only, with sources.
+
+- 2026-12-05: Update 1 recorded separately; see [Update 1](updates/update-01.md). D-007 to D-010. Fold in at phase end.
