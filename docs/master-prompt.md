@@ -2,9 +2,9 @@
 
 | Version | Date | What changed | Decision ID |
 | --- | --- | --- | --- |
-| 2.0 + Update 1 | 2026-12-05 | Linked Update 1; prior body remains in place until phase-end consolidation | D-007 to D-010 |
+| 2.0 + Updates 1–2 | 2026-12-05 | Linked Updates 1–2; prior body remains in place until phase-end consolidation | D-007 to D-012 |
 
-Update 1 takes precedence over conflicting instructions below: [Read Update 1](updates/update-01.md). The [living to-do list](portfolio-to-do-list.md) is authoritative.
+Updates 1 and 2 take precedence over conflicting instructions below: [Update 1](updates/update-01.md), [Update 2](updates/update-02.md). The [living to-do list](portfolio-to-do-list.md) is authoritative.
 
 Paste everything below the line into a new Claude chat (or a Claude Project's instructions) once. After that, just tell Claude which step you're on, for example: "I'm on Step 5."
 
@@ -124,3 +124,5 @@ Ask me which step I'm on. If I say I'm starting fresh, begin with Step 1. Before
 - Dec 2026: Competitor research moved to Step 4 only, with sources.
 
 - 2026-12-05: Update 1 recorded separately; see [Update 1](updates/update-01.md). D-007 to D-010. Fold in at phase end.
+
+- 2026-12-05: Update 2 records the Release 1 MVP and deferred scope; see [Update 2](updates/update-02.md). D-011 and D-012. Fold in at phase end.

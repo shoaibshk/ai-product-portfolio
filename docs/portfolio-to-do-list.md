@@ -5,6 +5,7 @@ This file is the single source of truth for the to-do list. Earlier Word or othe
 | Version | Date | What changed | Decision ID |
 | --- | --- | --- | --- |
 | 2.0 | 2026-12-05 | Adopted Update 1 and the living checklist | D-007 to D-010 |
+| 2.1 | 2026-12-05 | Clarified Release 1 MVP and deferred scope | D-011 to D-012 |
 
 ## Actual time spent
 
@@ -63,7 +64,7 @@ Part 0: Setup (30 minutes)
 ☐ Open a new Claude chat just for this weekend, so context stays in one place.
 ☐ Start a notes file called questions-to-learn.md. Anything you don’t understand goes here, and you clear it at the end of each day.
 The project in one paragraph
-You are the product and project manager at QuickPlate, a made-up food delivery app (think Uber Eats). Late and wrong orders are driving support tickets and losing customers. You will run a 6-week project to fix it: a new Order Issue Resolution flow, where a customer reports a problem and gets a fast, fair resolution (refund, credit, or re-delivery), and restaurants, couriers, and support can all see what happened.
+You are the product and project manager at QuickPlate, a made-up food delivery app (think Uber Eats). Late and wrong orders are driving support tickets and losing customers. You will run a 6-week project to fix it: a new Order Issue Resolution flow, where a customer reports a problem and gets a fast, fair resolution (refund, credit, or re-delivery), and customers and support can track issues, and restaurants can respond. Courier visibility and operations dashboard changes are deferred.
 Every step below produces one document or artifact for your portfolio, and they all connect. A risk in your log shows up in your status report. A decision from a meeting shows up in your decision log. That is what makes it look like a real project.
 Made-up team: you (PM), 5 developers, 1 QA, 1 designer, 1 support lead, 1 operations lead. Stakeholders: customers, restaurants, couriers, support, operations and finance, engineering, QA, design.
 Where things go in your repo:
@@ -93,7 +94,7 @@ Step 3b: Project foundation and Jira initiation
 ☐ Create the combined Decision and Change Log, risk log and assumptions log, each with a first entry. The decision log is back-filled under Update 1.
 ☐ Create a one-page change control approach and Definitions of Ready and Done for stories.
 ☐ Set up a team-managed Scrum Jira project, key QP, after checking the plan. Its description must say: Simulated project. Team activity is simulated.
-☐ Create three epics without stories: Report an issue, Resolve and refund, Visibility for restaurants/couriers/support.
+☐ Create three epics without stories: Report an issue, Resolve and refund, Visibility for restaurants and support. Courier visibility is deferred.
 ☐ Set columns To Do, In Progress, In Review, In Testing and Done; flag blocked work. Use design, build, testing, support-readiness, decision and change-request labels.
 ☐ Create release Order Issue Resolution v1.0 pilot. Keep risks and decisions in the logs, linked from Jira work by ID.
 ☐ Track discovery and initiation in Sprint 0 and move items as work progresses. Create Sprints 1–3 at their planning sessions, not in advance.
@@ -128,7 +129,7 @@ Step 9: Task list and schedule (35 minutes)
 ☐ Mark 4 to 5 milestones (requirements signed off, build complete, testing complete, pilot start, full launch).
 ☐ Ask Claude to turn it into a simple Gantt chart (Mermaid or a spreadsheet). Check that dependencies make sense.
 Step 10: Risk log (20 minutes)
-☐ Write 8 to 10 risks: description, likelihood, impact, owner, response, and status. Examples: restaurant mode of the app can’t show new statuses, courier training time, refund policy not agreed, QA capacity.
+☐ Write 8 to 10 risks: description, likelihood, impact, owner, response, and status. Examples: restaurant mode of the app can’t show new statuses, restaurant response readiness, refund policy interpretation, QA capacity.
 ☐ Ask Claude for 5 more risks you missed. Keep only the realistic ones.
 Done when: charter, stakeholder and communication plan, schedule, and risk log are in 06-project-coordination-pack.
 Phase 4: Define the solution (about 4 hours 30 minutes)
@@ -137,7 +138,7 @@ Step 11: Requirements pack (2 hours 30 minutes)
 ☐ Context and assumptions: half a page on how issue reporting works today and what is going wrong. Mark anything unsure as to confirm.
 ☐ Let Claude interview you: Before you write anything, ask me the 10 most important questions a product manager should answer first. Answer them in writing.
 ☐ Flow diagram: list the happy path (customer reports an issue, picks the problem, adds a photo, gets a resolution), then every point where it can fail. Ask Claude for a Mermaid diagram and check every arrow.
-☐ User stories: 6 to 8 stories covering the customer, restaurant, courier, support agent, and operations, each with Given / When / Then acceptance criteria. Ask Claude which criteria are vague or untestable and tighten them.
+☐ User stories: 6 to 8 stories covering the Release 1 customer, restaurant, support agent, and operations data export, each with Given / When / Then acceptance criteria. Ask Claude which criteria are vague or untestable and tighten them.
 ☐ Edge cases: write 10 on your own first (duplicate reports, photo upload fails, order already refunded, restaurant disputes the claim, courier marked it delivered). Then ask Claude for more, grouped by timing, data, permissions, customer behavior, and third-party services. Keep 15 or more that are realistic.
 ☐ 15 test cases in a table: ID, scenario, steps, expected result.
 ☐ Release checklist: testing, documentation, support enablement, pilot plan, monitoring, rollback.

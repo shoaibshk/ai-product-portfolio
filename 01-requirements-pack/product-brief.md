@@ -32,13 +32,14 @@ QuickPlate connects customers with local restaurants and couriers. It is one app
 
 Today, customers report order problems through a general Help page, agents have to chase details, and a refund typically takes 7 to 10 business days. This project aims to let customers report a problem and add a photo from the order screen, while giving agents one issue record to review. The goal is to make resolutions faster and more consistent.
 
-The six-week Order Issue Resolution project aims to provide:
+The six-week Order Issue Resolution project aims to pilot a first release with:
 
 - Customers: An order-linked report with an issue type and photo, plus the resolution and its status.
-- Restaurants: Visibility into issues linked to their orders and a way to respond.
-- Couriers: Visibility into delivery issues linked to their orders.
+- Restaurants: Visibility into issues linked to their orders and a simple note in response.
 - Support agents: An issue record combining order details, the customer report and photos, a timeline, policy-based suggested resolution options and an approval request.
-- Operations: Issue reporting in existing dashboards, including issue rate by type, city and restaurant, time to resolution, refund cost and refund queue.
+- Operations: An export of issue data. Record issue type, status and resolution time for each issue.
+
+Courier issue visibility and issue-level operations dashboard updates are deferred. A limited pilot in one city is planned; 10 percent of orders is an example, not an agreed target. Refund policy, the $50 approval threshold, finance batches of 200 per day and card refund timing are assumed unchanged. This release can improve reporting and review but does not change the finance batching or bank processing stages.
 
 Refund, credit and re-delivery are intended resolution options. Detailed rules, permissions and measures of fairness remain to be defined; the project does not claim these improvements have already happened.
 
