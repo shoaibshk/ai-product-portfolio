@@ -14,11 +14,11 @@ QuickPlate connects customers with local restaurants and couriers. It is one app
 
 ## Users
 
-- **Customers:** Browse, order, pay, track, rate and get help. They want correct food on time and a quick fix when something goes wrong.
-- **Restaurants:** Accept orders, update preparation times, mark orders ready and manage menus. They want clear orders and fair treatment in disputes.
-- **Couriers:** Accept deliveries, navigate, confirm pickup and drop-off and get paid. They want clear addresses, short waits and fair treatment.
-- **Support agents:** Use internal tools to look up order details, communicate with customers and make refund decisions using a separate policy.
-- **Operations and finance:** Monitor orders and delivery performance, review issue information assembled from ticket exports and process refunds.
+- Customers: Browse, order, pay, track, rate and get help. They want correct food on time and a quick fix when something goes wrong.
+- Restaurants: Accept orders, update preparation times, mark orders ready and manage menus. They want clear orders and fair treatment in disputes.
+- Couriers: Accept deliveries, navigate, confirm pickup and drop-off and get paid. They want clear addresses, short waits and fair treatment.
+- Support agents: Use internal tools to look up order details, communicate with customers and make refund decisions using a separate policy.
+- Operations and finance: Monitor orders and delivery performance, review issue information assembled from ticket exports and process refunds.
 
 ## How QuickPlate works today
 
@@ -34,16 +34,16 @@ Today, customers report order problems through a general Help page, agents have 
 
 The six-week Order Issue Resolution project aims to provide:
 
-- **Customers:** An order-linked report with an issue type and photo, plus the resolution and its status.
-- **Restaurants:** Visibility into issues linked to their orders and a way to respond.
-- **Couriers:** Visibility into delivery issues linked to their orders.
-- **Support agents:** An issue record combining order details, the customer report and photos, a timeline, policy-based suggested resolution options and an approval request.
-- **Operations:** Issue reporting in existing dashboards, including issue rate by type, city and restaurant, time to resolution, refund cost and refund queue.
+- Customers: An order-linked report with an issue type and photo, plus the resolution and its status.
+- Restaurants: Visibility into issues linked to their orders and a way to respond.
+- Couriers: Visibility into delivery issues linked to their orders.
+- Support agents: An issue record combining order details, the customer report and photos, a timeline, policy-based suggested resolution options and an approval request.
+- Operations: Issue reporting in existing dashboards, including issue rate by type, city and restaurant, time to resolution, refund cost and refund queue.
 
 Refund, credit and re-delivery are intended resolution options. Detailed rules, permissions and measures of fairness remain to be defined; the project does not claim these improvements have already happened.
 
 ## Fictional project team and stakeholders
 
-**Team:** Shoaib as product and project manager, five developers, one QA, one designer, one support lead and one operations lead.
+Team: Shoaib as product and project manager, five developers, one QA, one designer, one support lead and one operations lead.
 
-**Stakeholders:** Customers, restaurants, couriers, support, operations and finance, engineering, QA and design.
+Stakeholders: Customers, restaurants, couriers, support, operations and finance, engineering, QA and design.
