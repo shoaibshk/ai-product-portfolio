@@ -21,7 +21,7 @@ Status: working draft for Step 3b. This is a fictional independent project. Name
 
 ## Starter RACI
 
-R = responsible for doing the work; A = accountable for the decision or outcome; C = consulted; I = informed; — = no role assigned here. Each row has one A. Except for the decision rights specifically agreed with Shoaib, the assignments below are proposals to review.
+R = responsible for doing the work; A = accountable for the decision or outcome; C = consulted; I = informed; — = no role assigned here. Each row has one A.
 
 | Activity or decision | COO | Shoaib PM/PO | Support lead | Operations lead | Finance | Engineering lead | QA | Design | Privacy/security |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -41,10 +41,10 @@ R = responsible for doing the work; A = accountable for the decision or outcome;
 
 ## Open questions
 
-- Confirm the proposed RACI assignments, especially who owns photo-retention decisions and the pilot evidence.
+- Confirm who owns the photo-retention policy decision.
 - Confirm how customers and restaurants will be consulted using simulated inputs.
 - Set the charter baseline, sprint dates, pilot parameters and escalation timing during planning.
 
 ## AI notes
 
-ChatGPT assembled this working draft from Shoaib's role and approval decisions and proposed the remaining assignments. Shoaib should review each RACI row and correct any responsibilities that do not match the intended simulation.
+ChatGPT assembled this working draft from Shoaib's role and approval decisions and proposed the remaining assignments.
