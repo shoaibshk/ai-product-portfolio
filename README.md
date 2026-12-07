@@ -22,6 +22,7 @@ This repository is a work in progress. Several folders currently contain only a 
 - [05-master-case-story](05-master-case-story): Planned one-page case story connecting the project work and simulated results.
 - [06-project-coordination-pack](06-project-coordination-pack): Project planning, governance and closure documents.
   - [decision-and-change-log.md](06-project-coordination-pack/decision-and-change-log.md): Append-only record of decisions and changes.
+  - [quickplate-risk-register.xlsx](06-project-coordination-pack/quickplate-risk-register.xlsx): Risk ratings, owners, responses and review details.
   - [assumptions-log.md](06-project-coordination-pack/assumptions-log.md): Assumptions to validate and their possible impact.
 - [07-ui-mockups](07-ui-mockups): Planned concept screens that communicate requirements.
 - [docs](docs): Working instructions, the project to-do list, ideas, simulation records and numbered updates.
