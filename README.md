@@ -21,6 +21,7 @@ This repository is a work in progress. Several folders currently contain only a 
 - [04-meeting-notes-to-docs](04-meeting-notes-to-docs): Planned simulated ceremony notes and documents produced from them.
 - [05-master-case-story](05-master-case-story): Planned one-page case story connecting the project work and simulated results.
 - [06-project-coordination-pack](06-project-coordination-pack): Project planning, governance and closure documents.
+  - [project-charter.md](06-project-coordination-pack/project-charter.md): Initial goals, scope, measures, constraints and risks.
   - [stakeholder-raci.md](06-project-coordination-pack/stakeholder-raci.md): Stakeholder roles and a proposed responsibility matrix.
   - [decision-and-change-log.md](06-project-coordination-pack/decision-and-change-log.md): Append-only record of decisions and changes.
   - [quickplate-risk-register.xlsx](06-project-coordination-pack/quickplate-risk-register.xlsx): Risk ratings, owners, responses and review details.
